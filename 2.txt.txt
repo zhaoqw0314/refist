@@ -1,0 +1,22 @@
+1、克隆仓库
+如果你要参与一个已有的项目，首先需要将远程仓库克隆到本地：
+
+git clone https://github.com/username/repo.git
+cd repo
+2、创建新分支
+为了避免直接在 main 或 master 分支上进行开发，通常会创建一个新的分支：
+
+git checkout -b new-feature
+3、工作目录
+在工作目录中进行代码编辑、添加新文件或删除不需要的文件。
+
+4、暂存文件
+将修改过的文件添加到暂存区，以便进行下一步的提交操作：
+
+git add filename
+# 或者添加所有修改的文件
+git add .
+5、提交更改
+将暂存区的更改提交到本地仓库，并添加提交信息：
+
+git commit -m "Add new feature"
